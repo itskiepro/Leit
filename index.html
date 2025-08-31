@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Letter Animation</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('877bb29f-071c-43f9-a1dc-03c72fe92d40.jpeg') no-repeat center center/cover;
+      font-family: "Georgia", serif;
+    }
+
+    .envelope {
+      position: relative;
+      width: 340px;
+      height: 220px;
+      background: #fefefe;
+      border: 2px solid #333;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.5s;
+    }
+
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      background: #2c3e50;
+      transform-origin: top;
+      transition: transform 0.7s;
+      z-index: 2;
+    }
+
+    .letter {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #d8ecf7; /* soft blue aesthetic paper */
+      padding: 20px;
+      box-sizing: border-box;
+      font-size: 14px;
+      line-height: 1.6;
+      text-align: justify;
+      border-radius: 4px;
+      box-shadow: inset 0 0 8px rgba(0,0,0,0.1);
+      transition: bottom 0.7s;
+      overflow-y: auto;
+    }
+
+    .letter h2 {
+      text-align: center;
+      margin-top: 0;
+      font-size: 18px;
+      color: #2c3e50;
+    }
+
+    .envelope.open .flap {
+      transform: rotateX(-180deg);
+    }
+
+    .envelope.open .letter {
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="envelope" onclick="this.classList.toggle('open')">
+    <div class="flap"></div>
+    <div class="letter">
+      <h2>To my almost,</h2>
+      <p>
+        I never regret anything about us, but if there's one thing I wish you could have seen, it would be the little things I did for love and for you. 
+        I want to see you achieve everything you told me before, even without me in your life. 
+        This will serve as a closure for myself so I can now finally let you go.
+      </p>
+      <p>
+        Lastly, I hope you find someone whose presence is enough to comfort you, because I think that was something I couldn't give to you. 
+        No matter how I try to comfort you, it just doesn't reach you. 
+        Thank you for loving me very much, may the universe stop us from crossing paths again.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
